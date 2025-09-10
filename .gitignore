@@ -1,0 +1,23 @@
+
+# Frontend (Node/React/Vue/etc.)
+
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.DS_Store
+
+
+# Backend (Node/Express, Python, Java, etc.)
+
+backend/node_modules/
+backend/dist/
+backend/__pycache__/     # Python cache
+backend/.env
+backend/.DS_Store
+
+
+# General / OS
+
+*.log
+.DS_Store
+.env
