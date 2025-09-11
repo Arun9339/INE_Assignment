@@ -33,6 +33,8 @@ app.use("/columns", columnRoutes);
 app.use("/cards", cardRoutes);
 app.use("/audits", auditRoutes);
 
+import { createAdapter } from "@socket.io/redis-adapter";
+
 // Configure Socket.IO — CORS open for dev; restrict in prod
 const io = new Server(httpServer, {
   cors: {
